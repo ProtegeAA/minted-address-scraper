@@ -1,0 +1,16 @@
+{
+  "name": "minted-address-scraper",
+  "version": "1.0.0",
+  "description": "Scraper for backing up Minted.com address book to CSV",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.57.0"
+  }
+}
